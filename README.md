@@ -68,22 +68,22 @@ Minecraft Bedrock add-ons built from my kids’ ideas. My kids have ideas. Minec
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://ivantokar.com/series/molecules-of-swift/"><img src="https://ivantokar.com/blog/molecules-of-swift-hero-010.webp" alt="Associated Values: Put Data Where It Belongs" width="100%"></a>
+      <a href="https://ivantokar.com/series/molecules-of-swift/"><img src="https://ivantokar.com/blog/molecules-of-swift-hero-015.webp" alt="private(set): Expose State Without Exposing Mutation" width="100%"></a>
       <br>
       <b><a href="https://ivantokar.com/series/molecules-of-swift/">Molecules of Swift</a></b>
       <br>
       A small piece of Swift, taken apart.
       <br><br>
-      <sub>Latest: <a href="https://ivantokar.com/posts/associated-values-put-data-where-it-belongs/">Associated Values: Put Data Where It Belongs</a></sub>
+      <sub>Latest: <a href="https://ivantokar.com/posts/private-set-expose-state-without-exposing-mutation/">private(set): Expose State Without Exposing Mutation</a></sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://ivantokar.com/series/daily-almost-swift-open-source-overview/"><img src="https://ivantokar.com/blog/daily-almost-swift-open-source-overview-hero-016.webp" alt="Swift Log: Why Context Metadata Belongs at the Logging Boundary" width="100%"></a>
+      <a href="https://ivantokar.com/series/daily-almost-swift-open-source-overview/"><img src="https://ivantokar.com/blog/daily-almost-swift-open-source-overview-hero-022.webp" alt="FailKit: Testing the Assertions That Test Your Code" width="100%"></a>
       <br>
       <b><a href="https://ivantokar.com/series/daily-almost-swift-open-source-overview/">Daily (almost) Swift Open Source Overview</a></b>
       <br>
       Swift open source, read from the source.
       <br><br>
-      <sub>Latest: <a href="https://ivantokar.com/posts/swift-log-context-metadata-at-the-logging-boundary/">Swift Log: Why Context Metadata Belongs at the Logging Boundary</a></sub>
+      <sub>Latest: <a href="https://ivantokar.com/posts/failkit-testing-the-assertions-that-test-your-code/">FailKit: Testing the Assertions That Test Your Code</a></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://ivantokar.com/series/the-grey-rhino-files/"><img src="https://ivantokar.com/blog/the-gray-rhino-files-hero-004.webp" alt="The 21st Field: CrowdStrike’s Windows Outage" width="100%"></a>
@@ -99,25 +99,25 @@ Minecraft Bedrock add-ons built from my kids’ ideas. My kids have ideas. Minec
 
 ## Latest Writing
 
-📃 [Associated Values: Put Data Where It Belongs](https://ivantokar.com/posts/associated-values-put-data-where-it-belongs/)
+📃 [FailKit: Testing the Assertions That Test Your Code](https://ivantokar.com/posts/failkit-testing-the-assertions-that-test-your-code/)
 
-Model Swift enum cases with their own data, extract associated values with patterns, and understand what this design does and does not guarantee.
+How FailKit separates custom assertion logic from failure reporting, preserves call-site diagnostics, and bridges XCTest and Swift Testing.
 
-📃 [Swift Log: Why Context Metadata Belongs at the Logging Boundary](https://ivantokar.com/posts/swift-log-context-metadata-at-the-logging-boundary/)
+📃 [private(set): Expose State Without Exposing Mutation](https://ivantokar.com/posts/private-set-expose-state-without-exposing-mutation/)
 
-How Swift Log combines stable logger metadata, runtime providers, and per-event overrides without coupling application code to a backend.
+Separate reading from writing in Swift with private(set), preserve state through explicit operations, and understand the limits of setter access control.
 
-📃 [switch: Let Exhaustiveness Work for You](https://ivantokar.com/posts/switch-let-exhaustiveness-work-for-you/)
+📃 [xmap.nvim: Making Large-File Navigation Fast](https://ivantokar.com/posts/xmap-nvim-making-large-file-navigation-fast/)
 
-Use exhaustive Swift switch matching to model every state, bind associated values, and understand when a default branch hides changes.
+How xmap.nvim separated viewport updates from outline rebuilding and cut median cursor-update time from 426.4 ms to 0.34 ms on a large Lua fixture.
 
-📃 [SwiftNIO: Why ByteBuffer Has Two Cursors](https://ivantokar.com/posts/swiftnio-why-bytebuffer-has-two-cursors/)
+📃 [TyYa: Shared Codes Without a Shared Server](https://ivantokar.com/posts/tyya-shared-codes-without-a-shared-server/)
 
-How separate reader and writer indexes make partial network messages manageable.
+How TyYa uses a shared secret, time, and a precise protocol to generate matching human-readable codes on independent native apps without a server.
 
-📃 [for case and where: Filter While You Iterate](https://ivantokar.com/posts/for-case-and-where-filter-while-you-iterate/)
+📃 [SemanticVersion: When Precedence Is Not Equality](https://ivantokar.com/posts/semanticversion-when-precedence-is-not-equality/)
 
-Use Swift for case to select matching values during iteration, bind associated data, and add precise where conditions without hiding the loop’s intent.
+Swift Package Index’s SemanticVersion shows how parsing, numeric prerelease ordering, and structural equality serve different purposes in release tooling.
 
 ## Elsewhere
 
